@@ -1,3 +1,5 @@
+
+// Programado por Santiago Rayas - A01715298
 #include <stdio.h>
 
 int main() {
